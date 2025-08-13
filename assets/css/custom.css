@@ -1,0 +1,45 @@
+/* Gradient Hero Section */
+.md-content__inner h1:first-of-type {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Tagline under title */
+.md-content__inner blockquote {
+  font-size: 1.25rem;
+  font-style: italic;
+  text-align: center;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* Feature Cards Styling */
+.grid.cards > * {
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 1rem;
+  background: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.grid.cards > *:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Button Enhancements */
+.md-button--primary {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  border-radius: 25px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 600;
+}
+
+.md-button--primary:hover {
+  opacity: 0.9;
+}
