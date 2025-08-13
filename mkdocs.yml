@@ -1,0 +1,41 @@
+site_name: DocScanner
+site_url: https://<your-username>.github.io/docscanner
+site_description: "RAG-powered AI Review Tool for User Manuals"
+site_author: Tharun
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+
+nav:
+  - Home: index.md
+  - Features: features.md
+  - About: about.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - footnotes
+  - meta
+  - def_list
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.emoji
+
+plugins:
+  - search
+
+extra_css:
+  - assets/css/custom.css
